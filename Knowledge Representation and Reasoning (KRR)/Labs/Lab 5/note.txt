@@ -12,3 +12,13 @@ In clique query (we read the table) vs out of clique query
 Running intersections. If two nodes contain A, then the entire path from one node the other must contain A
 
 For bonus, we find the minimal subtree that contains all needed nodes
+
+
+Moralize the Bayesian network.
+Triangulate the moral graph.
+Identify maximal cliques.
+Build a maximum-weight spanning tree—the junction tree.
+Assign BN factors to cliques.
+Incorporate evidence.
+Calibrate the tree using belief propagation.
+Answer clique and out-of-clique queries.
